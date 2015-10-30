@@ -1,24 +1,24 @@
-###Q1                                        ##### DataType in MySQL .....
+###Q1                                        ### DataType in MySQL .....
    ###DataType......
 Data type is a term used in programing.it is a classification of data that help to defined the variable in database.
 variable is a space in a memory . each veriable has its own datatype...
 some important datatype in MySQL are as follows.........
-     ###1.Numeric DataType.
-     ###2.String DataType.
-     ###3.Data And Time DataType.
+           ##1.Numeric DataType.
+           ##2.String DataType.
+           ##3.Data And Time DataType.
 ###Numeric DataType......
 this data type is use for normal numbers. its contain integer and float values.like 1,2,3....
 1.0,3.6,4.7..........
 they can be added , subtracted , multiplied and devided...
-         ###Description
-##**TINYINT** A very small integer 
-##**SMALLINT** A small integer 
-##**MEDIUMINT** A medium-sized integer 
-##**INT** A standard integer 
-##**BIGINT** A large integer 
-##**DECIMAL** A fixed-point number 
-##**FLOAT** A single-precision floating-point number 
-##**DOUBLE** A double-precision floating-point number
+             ###Description
+**TINYINT** A very small integer 
+**SMALLINT** A small integer 
+**MEDIUMINT** A medium-sized integer 
+**INT** A standard integer 
+**BIGINT** A large integer 
+**DECIMAL** A fixed-point number 
+**FLOAT** A single-precision floating-point number 
+**DOUBLE** A double-precision floating-point number
       ###String Data Type......
  this data type is used for text and binary data number store in a text base field and not available for use in mathematical equation without converting them...
             ### Description
