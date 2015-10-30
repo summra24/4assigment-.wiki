@@ -11,8 +11,8 @@ this data type is use for normal numbers. its contain integer and float values.l
 1.0,3.6,4.7..........
 they can be added , subtracted , multiplied and devided...
              ###Description
-**TINYINT** A very small integer 
-**SMALLINT** A small integer 
+#**TINYINT** A very small integer 
+#**SMALLINT** A small integer 
 **MEDIUMINT** A medium-sized integer 
 **INT** A standard integer 
 **BIGINT** A large integer 
