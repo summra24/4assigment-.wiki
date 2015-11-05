@@ -4,11 +4,12 @@
 Data type is a term used in programing.it is a classification of data that help to defined the variable in database.
 variable is a space in a memory . each veriable has its own datatype...
 some important datatype in MySQL are as follows.........
-           #1.Numeric DataType.
 
-           #2.String DataType.
+           1.Numeric DataType.
 
-           #3.Data And Time DataType.
+           2.String DataType.
+
+           3.Data And Time DataType.
 
 #Numeric DataType......
 
